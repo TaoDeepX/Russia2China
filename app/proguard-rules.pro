@@ -1,0 +1,3 @@
+-keep class com.translator.wechat.data.db.** { *; }
+-keep class com.translator.wechat.data.api.** { *; }
+-dontwarn okhttp3.**
